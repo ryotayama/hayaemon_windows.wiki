@@ -1,0 +1,19 @@
+== Windows版 ==
+* 使用言語：C++
+* 環境：Microsoft Visual C++ 2017、Windows SDK
+
+== Mac版 ==
+* 使用言語：C++
+* 環境：Apple LLVM version 6.0以上、Qt 5.9以上、CMake 3.0.2以上
+
+== iOS版 ==
+* 使用言語：Objective-C
+* 環境：Xcode
+
+== Android版 ==
+* 使用言語：Java
+* 環境：Android Studio
+
+== 使用ライブラリー ==
+* サウンド関連の実装には、高性能オーディオライブラリ「BASS」を使用しています。
+** Un4seen Developments : [//www.un4seen.com/ https://www.un4seen.com/]
