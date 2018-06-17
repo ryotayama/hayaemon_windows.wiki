@@ -6,3 +6,8 @@
 ## 広告非表示
 * Apple IDアカウントに紐付いている為、一度非表示にすればアカウントを変えない限り非表示にする事ができる。
 * 機種変更などで再度表示されてしまった場合は、「メニュー」→「広告を非表示にする」→「購入済み」を選択する事で非表示にする事ができる。
+
+## iOS のUIデザインのヒント
+Ver. 2.50時点でUIデザインに準拠していない箇所がいくつかあるのでメモ。
+* [ユーザインターフェイスのデザインのヒント](https://developer.apple.com/design/tips/jp/) - Apple Developer：日本語
+* [Themes - iOS - iOS - Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/) - Apple Developer：英語
