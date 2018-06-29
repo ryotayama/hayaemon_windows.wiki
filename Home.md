@@ -1,13 +1,14 @@
-# ハヤえもんのWikiへようこそ！
-
-[ハヤえもんWindows版ビルドのやり方](http://hayaemon.jp/blog/archives/2674)
-
-## このWindows版のリポジトリとissueについて
+# このWindows版のリポジトリとissueについて
 オープンソースである**Windows版**とクローズドソースの**iOS版**のissueを管理しています。<br>
 Android版のソースコードをオープンソースに変更するまでは、このリポジトリにてWindows版、iOS版、Android版、Mac版の全てのissueを管理していました。<br>
 Android版のソースコードをオープンソースに変更したタイミングで[Android版](https://github.com/ryotayama/Hayaemon_Android)と[Mac版](https://github.com/ryotayama/Hayaemon_macOS/)のそれぞれのリポジトリを作成しました。<br>
 そしてAndroid版とMac版のissue移転登録が終わるまでは各OS専用のissueは残ったままになります。
 
+***
+
+### [ハヤえもんWindows版ビルドのやり方](http://hayaemon.jp/blog/archives/2674) - 聞々ハヤえもん開発者ブログの記事です。
+
+***
 
 ## バージョンの表記について
 普通は「XX.YY.ZZ.0000」＝ メジャーバージョン.マイナーバージョン.セキュリティーパッチバージョン.ビルド番号ですが、
@@ -19,6 +20,8 @@ Android版のソースコードをオープンソースに変更したタイミ�
 
 ### iOS版 / Android版
 Windows版とは違いベータ版は挟まれずにリリースごとに「X.YY」の「YY」の部分がリリースごとに1ずつ増え、リリース100回ごとに「X.YY」の「X」の部分が1増えます。
+
+***
 
 ## Q&A
 ### iOS版の更新回数が多いのですが1週間に最大何回アップデートした事があるのか教えてください。
