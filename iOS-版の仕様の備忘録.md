@@ -17,3 +17,14 @@
 Ver. 2.50時点でUIデザインに準拠していない箇所がいくつかあるのでメモ。
 * [ユーザインターフェイスのデザインのヒント](https://developer.apple.com/design/tips/jp/) - Apple Developer：日本語
 * [Themes - iOS - iOS - Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/) - Apple Developer：英語
+
+## Ver 2.60 時点でオリジナルで作ってる画面リスト
+* 再生リスト画面 
+* コントロール画面 
+* ループ画面 
+* イコライザ画面 
+* エフェクト画面 
+* エフェクト詳細画面 
+* 更新履歴画面 
+* Dropboxのファイル選択画面 
+* 歌詞表示画面
